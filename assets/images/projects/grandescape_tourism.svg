@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060e22" />
+      <stop offset="50%" stop-color="#081b3b" />
+      <stop offset="100%" stop-color="#050917" />
+    </linearGradient>
+    <linearGradient id="tourGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+    <linearGradient id="tourGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#db2777" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+    <filter id="glow3" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="480" fill="url(#bgGrad3)" rx="16" />
+  
+  <g opacity="0.06" stroke="#ffffff" stroke-width="1">
+    <path d="M0,60 H800 M0,120 H800 M0,180 H800 M0,240 H800 M0,300 H800 M0,360 H800 M0,420 H800" />
+    <path d="M60,0 V480 M140,0 V480 M220,0 V480 M300,0 V480 M380,0 V480 M460,0 V480 M540,0 V480 M620,0 V480 M700,0 V480" />
+  </g>
+
+  <circle cx="180" cy="140" r="150" fill="#0284c7" opacity="0.16" filter="url(#glow3)" />
+  <circle cx="680" cy="320" r="140" fill="#dd0031" opacity="0.12" filter="url(#glow3)" />
+
+  <rect x="35" y="30" width="730" height="420" rx="12" fill="#091126" fill-opacity="0.95" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" />
+  
+  <!-- Browser Header -->
+  <path d="M35,30 h730 a12,12 0 0 1 12,12 v34 h-754 v-34 a12,12 0 0 1 12,-12 z" fill="#101a35" />
+  <circle cx="60" cy="53" r="5.5" fill="#ef4444" />
+  <circle cx="78" cy="53" r="5.5" fill="#f59e0b" />
+  <circle cx="96" cy="53" r="5.5" fill="#10b981" />
+  <text x="130" y="58" fill="#38bdf8" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="bold">
+    ✈️ GrandEscape — Tourism Information &amp; Booking Portal
+  </text>
+  <rect x="540" y="41" width="205" height="24" rx="5" fill="rgba(221,0,49,0.2)" stroke="#dd0031" stroke-width="1" />
+  <text x="642" y="57" fill="#ff809b" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="bold" text-anchor="middle">
+    Angular 8-Week Internship
+  </text>
+
+  <!-- Hero Banner -->
+  <g transform="translate(55, 85)">
+    <rect width="690" height="95" rx="8" fill="url(#tourGrad1)" fill-opacity="0.35" stroke="rgba(56,189,248,0.3)" stroke-width="1" />
+    <text x="24" y="36" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="bold">
+      Discover Extraordinary Global Destinations
+    </text>
+    <text x="24" y="58" fill="#bae6fd" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5">
+      Interactive browsing, search &amp; filtering, component routing, and validated booking engine.
+    </text>
+
+    <!-- Search Bar -->
+    <g transform="translate(20, 68)">
+      <rect width="650" height="44" rx="6" fill="#070d1e" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+      <text x="20" y="27" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="11">📍 Destination: All Places ▾</text>
+      <text x="200" y="27" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="11">📅 Travel Dates ▾</text>
+      <text x="360" y="27" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="11">👥 Guests: 2 ▾</text>
+      <rect x="535" y="7" width="100" height="30" rx="5" fill="#0284c7" />
+      <text x="585" y="26" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle">Filter / Search</text>
+    </g>
+  </g>
+
+  <!-- Cards Grid -->
+  <g transform="translate(55, 235)">
+    <g transform="translate(0, 0)">
+      <rect width="215" height="195" rx="8" fill="#0a1127" stroke="rgba(56,189,248,0.3)" stroke-width="1.2" />
+      <rect x="10" y="10" width="195" height="90" rx="6" fill="url(#tourGrad1)" opacity="0.7" />
+      <text x="20" y="60" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="bold">Alpine Heights</text>
+      <text x="20" y="122" fill="#e2e8f0" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="bold">Swiss Alps Expedition</text>
+      <text x="20" y="140" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5">7 Days • Full Package</text>
+      <rect x="20" y="156" width="175" height="26" rx="5" fill="#0369a1" />
+      <text x="107" y="173" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle">Book Now (Validated)</text>
+    </g>
+
+    <g transform="translate(235, 0)">
+      <rect width="215" height="195" rx="8" fill="#0a1127" stroke="rgba(219,39,119,0.3)" stroke-width="1.2" />
+      <rect x="10" y="10" width="195" height="90" rx="6" fill="url(#tourGrad2)" opacity="0.7" />
+      <text x="20" y="60" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="bold">Tropical Serenity</text>
+      <text x="20" y="122" fill="#e2e8f0" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="bold">Bali Island Getaway</text>
+      <text x="20" y="140" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5">5 Days • Luxury Resort</text>
+      <rect x="20" y="156" width="175" height="26" rx="5" fill="#be185d" />
+      <text x="107" y="173" fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle">Book Now (Validated)</text>
+    </g>
+
+    <g transform="translate(470, 0)">
+      <rect width="220" height="195" rx="8" fill="#080f22" stroke="rgba(16,185,129,0.4)" stroke-width="1.2" />
+      <text x="16" y="26" fill="#34d399" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="bold">⚡ Angular Architecture</text>
+      <text x="16" y="50" fill="#cbd5e1" font-family="'Plus Jakarta Sans', sans-serif" font-size="10">• Component Modularity</text>
+      <text x="16" y="68" fill="#cbd5e1" font-family="'Plus Jakarta Sans', sans-serif" font-size="10">• Angular Client Routing</text>
+      <text x="16" y="86" fill="#cbd5e1" font-family="'Plus Jakarta Sans', sans-serif" font-size="10">• Reactive Form Validation</text>
+      <text x="16" y="104" fill="#cbd5e1" font-family="'Plus Jakarta Sans', sans-serif" font-size="10">• LocalStorage Persistence</text>
+
+      <rect x="14" y="122" width="192" height="58" rx="6" fill="#102237" stroke="#38bdf8" stroke-width="0.9" />
+      <text x="22" y="140" fill="#38bdf8" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="bold">Infosys Springboard 6.0</text>
+      <text x="22" y="156" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="9">Feb 2026 – Mar 2026</text>
+      <text x="22" y="170" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="9">Status: Virtual Intern</text>
+    </g>
+  </g>
+</svg>

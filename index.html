@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hashmi Patan | Aspiring Software Engineer & Full Stack Developer</title>
+  
+  <!-- Meta SEO & Open Graph -->
+  <meta name="description" content="Official developer portfolio of Hashmi Patan — Aspiring Software Engineer, B.Tech CSE (82.5%), Full-Stack Developer (MERN & Angular), and Deep Learning Researcher (IEEE ICIH 2025)." />
+  <meta name="keywords" content="Hashmi Patan, Software Engineer, Full Stack Developer, MERN Stack, Angular, Deep Learning, Python, IEEE ICIH 2025, Portfolio, Narasaraopet Engineering College" />
+  <meta name="author" content="Hashmi Patan" />
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Hashmi Patan | Aspiring Software Engineer Portfolio" />
+  <meta property="og:description" content="Explore my software projects, deep learning research presented at IEEE ICIH 2025, Infosys Springboard internship, and technical skills." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/hashmi_patan.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- FontAwesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Devicon for Technology Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236366f1'/><text x='50' y='65' font-size='50' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'>HP</text></svg>" />
+</head>
+<body>
+
+  <!-- Background Canvas & Glow Orbs -->
+  <canvas id="particle-canvas"></canvas>
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+  <div class="cursor-spotlight"></div>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="#home" class="brand-logo">
+    <div class="logo-badge">PH</div>
+    <span><span class="gradient-text">Hashmi Patan</span></span>
+</a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#terminal" class="nav-link">Terminal</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">
+          <i class="fa-solid fa-paper-plane"></i> Get In Touch
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobile-drawer">
+    <a href="#home" class="mobile-nav-link active"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="#about" class="mobile-nav-link"><i class="fa-solid fa-user"></i> About Me</a>
+    <a href="#skills" class="mobile-nav-link"><i class="fa-solid fa-code"></i> Technical Skills</a>
+    <a href="#projects" class="mobile-nav-link"><i class="fa-solid fa-laptop-code"></i> Projects</a>
+    <a href="#experience" class="mobile-nav-link"><i class="fa-solid fa-briefcase"></i> Experience</a>
+    <a href="#education" class="mobile-nav-link"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+    <a href="#certifications" class="mobile-nav-link"><i class="fa-solid fa-certificate"></i> Certifications</a>
+    <a href="#achievements" class="mobile-nav-link"><i class="fa-solid fa-trophy"></i> Achievements</a>
+    <a href="#terminal" class="mobile-nav-link"><i class="fa-solid fa-terminal"></i> Interactive CLI</a>
+    <a href="#contact" class="mobile-nav-link"><i class="fa-solid fa-envelope"></i> Contact</a>
+    <div style="margin-top: 20px; display: flex; flex-direction: column; gap: 10px;">
+      <a href="Hashmi_Patan_Resume.pdf" download="Hashmi_Patan_Resume.pdf" class="btn btn-primary">
+        <i class="fa-solid fa-download"></i> Download Resume
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ==========================================
+         HERO SECTION
+         ========================================== -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <!-- Hero Text Column -->
+        <div class="hero-content reveal">
+          <div class="hero-status-pill">
+            <span class="pulse-dot"></span>
+            <span>Open to Software Engineering Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Hashmi Patan</span>
+          </h1>
+
+          <div class="hero-typewriter-wrapper">
+            <span class="prefix">&gt;</span>
+            <span class="typewriter-text" id="typewriter"></span>
+            <span class="cursor-blink">|</span>
+          </div>
+
+          <p class="hero-bio">
+            An enthusiastic software graduate seeking an entry-level position to apply programming skills, problem-solving abilities, and a strong learning mindset in designing, developing, and maintaining efficient and reliable software solutions.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-rocket"></i> View My Projects
+            </a>
+            <a href="Hashmi_Patan_Resume.pdf" download="Hashmi_Patan_Resume.pdf" class="btn btn-secondary">
+              <i class="fa-solid fa-download"></i> Download Resume
+            </a>
+            <button class="btn btn-secondary open-resume-modal">
+              <i class="fa-solid fa-eye"></i> View Resume
+            </button>
+          </div>
+
+          <div class="hero-socials">
+            <span class="social-label">Connect:</span>
+            <a href="https://github.com/22471A05B6" target="_blank" rel="noopener noreferrer" class="btn-icon" title="GitHub Profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/hashmi-patan-670865276" target="_blank" rel="noopener noreferrer" class="btn-icon" title="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:patanhashmi20@gmail.com" class="btn-icon" title="Send Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="tel:+919618093160" class="btn-icon" title="Call Me">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual Column -->
+        <div class="hero-visual reveal">
+          <div class="hero-card-stack">
+            
+            <!-- Floating Badge 1 -->
+            <div class="floating-badge badge-pos-1">
+              <i class="devicon-python-plain" style="color:#38bdf8; font-size:1.1rem;"></i>
+              <span>Deep Learning &amp; AI</span>
+            </div>
+
+            <!-- Profile Photo Card -->
+            <div class="profile-photo-card">
+              <div class="profile-img-container">
+                <img src="assets/images/hashmi_patan.jpg" alt="Hashmi Patan" />
+                <div class="profile-corner-badge">
+                  <span class="profile-name">Hashmi Patan</span>
+                  <span class="profile-score">82.5% Aggregate</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Badge 2 -->
+            <div class="floating-badge badge-pos-2">
+              <i class="devicon-react-original" style="color:#61dafb; font-size:1.1rem;"></i>
+              <span>MERN &amp; Angular</span>
+            </div>
+
+            <!-- Interactive Developer Code Box -->
+            <div class="code-window">
+              <div class="code-window-header">
+                <div class="window-dots">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                </div>
+                <div style="display:flex; gap:6px;">
+                  <button class="code-tab-btn active" data-tab="profile" style="background:transparent; border:none; color:#38bdf8; font-size:0.75rem; font-family:var(--font-code); cursor:pointer; font-weight:600;">profile.ts</button>
+                  <button class="code-tab-btn" data-tab="tech" style="background:transparent; border:none; color:#94a3b8; font-size:0.75rem; font-family:var(--font-code); cursor:pointer; font-weight:600;">stack.ts</button>
+                  <button class="code-tab-btn" data-tab="research" style="background:transparent; border:none; color:#94a3b8; font-size:0.75rem; font-family:var(--font-code); cursor:pointer; font-weight:600;">ieee.ts</button>
+                </div>
+              </div>
+              <div class="code-content" id="hero-code-block">
+                <span class="code-keyword">const</span> <span class="code-var">candidate</span> = {
+  <span class="code-key">name</span>: <span class="code-string">"Hashmi Patan"</span>,
+  <span class="code-key">currentDegree</span>: <span class="code-string">"M.Tech CSE @ VFSTR (Pursuing)"</span>,
+  <span class="code-key">bachelors</span>: <span class="code-string">"B.Tech CSE @ NEC (82.5%)"</span>,
+  <span class="code-key">specialization</span>: <span class="code-string">"Full Stack Web &amp; Deep Learning"</span>,
+  <span class="code-key">status</span>: <span class="code-string">"Open to Opportunities"</span>
+};
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         STATS / METRIC STRIP (Verified Facts Only)
+         ========================================== -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          
+          <div class="glass-card stat-card reveal">
+            <div class="stat-icon-wrap"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="stat-number gradient-text">82.5%</div>
+            <div class="stat-label">B.Tech CSE Aggregate</div>
+          </div>
+
+          <div class="glass-card stat-card reveal">
+            <div class="stat-icon-wrap"><i class="fa-solid fa-award"></i></div>
+            <div class="stat-number cyan-gradient-text">IEEE '25</div>
+            <div class="stat-label">Conference Paper Presentation</div>
+          </div>
+
+          <div class="glass-card stat-card reveal">
+            <div class="stat-icon-wrap"><i class="fa-solid fa-briefcase"></i></div>
+            <div class="stat-number gradient-text">8 Weeks</div>
+            <div class="stat-label">Infosys Springboard Internship</div>
+          </div>
+
+          <div class="glass-card stat-card reveal">
+            <div class="stat-icon-wrap"><i class="fa-solid fa-certificate"></i></div>
+            <div class="stat-number cyan-gradient-text">4+</div>
+            <div class="stat-label">Industry Certifications</div>
+          </div>
+
+          <div class="glass-card stat-card reveal">
+            <div class="stat-icon-wrap"><i class="fa-solid fa-layer-group"></i></div>
+            <div class="stat-number gradient-text">3+</div>
+            <div class="stat-label">Core AI &amp; Full-Stack Projects</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT ME SECTION
+         ========================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag"><i class="fa-solid fa-user"></i> About Me</div>
+          <h2 class="section-title">Passionate About <span class="gradient-text">Engineering &amp; Innovation</span></h2>
+          <p class="section-subtitle">A look into my academic journey, software engineering focus, and core principles.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Summary Card -->
+          <div class="glass-card about-summary-card reveal">
+            <h3 class="about-summary-title">
+              <i class="fa-solid fa-terminal" style="color:var(--primary-light);"></i>
+              Software Engineer &amp; M.Tech Scholar
+            </h3>
+            <p class="about-text">
+              I am currently pursuing my <strong>M.Tech in Computer Science &amp; Engineering</strong> at <strong>Vignan's Foundation for Science, Technology &amp; Research (VFSTR)</strong>. I completed my B.Tech in CSE from Narasaraopet Engineering College (2022–2026) with an <strong>82.5% aggregate</strong>.
+            </p>
+            <p class="about-text">
+              My engineering journey combines full-stack web development (MERN stack and Angular) with applied deep learning research. I have successfully published and presented medical imaging deep learning research at the <strong>IEEE ICIH 2025 International Conference</strong> and completed an 8-week software development internship with Infosys Springboard.
+            </p>
+            
+            <div class="about-info-list">
+              <div>
+                <div class="info-item-label">Location</div>
+                <div class="info-item-value"><i class="fa-solid fa-location-dot" style="color:var(--accent-cyan);"></i> Guntur, AP, India</div>
+              </div>
+              <div>
+                <div class="info-item-label">Current Degree</div>
+                <div class="info-item-value"><i class="fa-solid fa-user-graduate" style="color:var(--accent-cyan);"></i> M.Tech CSE @ VFSTR</div>
+              </div>
+              <div>
+                <div class="info-item-label">Email</div>
+                <div class="info-item-value"><i class="fa-solid fa-envelope" style="color:var(--accent-emerald);"></i> patanhashmi20@gmail.com</div>
+              </div>
+              <div>
+                <div class="info-item-label">Phone</div>
+                <div class="info-item-value"><i class="fa-solid fa-phone" style="color:#fbbf24;"></i> +91-9618093160</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillars Grid -->
+          <div class="about-pillars-grid">
+            
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-icon"><i class="fa-solid fa-laptop-code"></i></div>
+              <h4 class="pillar-title">Full Stack Web Engineering</h4>
+              <p class="pillar-desc">Skilled in developing responsive applications with React.js, Angular, Node.js, Express, and MongoDB, implementing component architecture and RESTful APIs.</p>
+            </div>
+
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-icon cyan"><i class="fa-solid fa-brain"></i></div>
+              <h4 class="pillar-title">Deep Learning &amp; AI</h4>
+              <p class="pillar-desc">Experienced in developing hybrid CNN–RNN architectures (LSTM/GRU/BiLSTM) for image classification, data preprocessing, and model optimization.</p>
+            </div>
+
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-icon emerald"><i class="fa-solid fa-lightbulb"></i></div>
+              <h4 class="pillar-title">Problem Solving &amp; Logic</h4>
+              <p class="pillar-desc">Strong foundation in programming with Python and SQL, algorithms, and modular design patterns with a disciplined analytical mindset.</p>
+            </div>
+
+            <div class="glass-card pillar-card reveal">
+              <div class="pillar-icon purple"><i class="fa-solid fa-users"></i></div>
+              <h4 class="pillar-title">Collaboration &amp; Adaptability</h4>
+              <p class="pillar-desc">Effective communicator, team player, and quick learner capable of embracing new technologies and thriving in collaborative environments.</p>
+            </div>
+
+            <!-- Languages Box -->
+            <div class="glass-card spoken-languages-box reveal">
+              <div class="spoken-languages-title">
+                <i class="fa-solid fa-language" style="color:var(--accent-cyan); font-size:1.2rem;"></i>
+                <span>Languages Known:</span>
+              </div>
+              <div class="lang-badges">
+                <span class="lang-pill"><i class="fa-solid fa-circle-check" style="color:var(--accent-emerald)"></i> English</span>
+                <span class="lang-pill"><i class="fa-solid fa-circle-check" style="color:var(--accent-emerald)"></i> Telugu</span>
+                <span class="lang-pill"><i class="fa-solid fa-circle-check" style="color:var(--accent-emerald)"></i> Hindi</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         TECHNICAL SKILLS SECTION
+         ========================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag"><i class="fa-solid fa-code"></i> Technical Stack</div>
+          <h2 class="section-title">Skills &amp; <span class="gradient-text">Technologies</span></h2>
+          <p class="section-subtitle">Verified technical proficiencies across programming, web stacks, deep learning, and tooling.</p>
+        </div>
+
+        <!-- Filter Nav -->
+        <div class="skills-filter-nav reveal">
+          <button class="filter-btn skill-filter-btn active" data-filter="all"><i class="fa-solid fa-border-all"></i> All Skills</button>
+          <button class="filter-btn skill-filter-btn" data-filter="languages"><i class="fa-solid fa-terminal"></i> Languages</button>
+          <button class="filter-btn skill-filter-btn" data-filter="frontend"><i class="fa-brands fa-react"></i> Frontend</button>
+          <button class="filter-btn skill-filter-btn" data-filter="backend"><i class="fa-brands fa-node-js"></i> Backend &amp; MERN</button>
+          <button class="filter-btn skill-filter-btn" data-filter="ai"><i class="fa-solid fa-brain"></i> AI &amp; Deep Learning</button>
+          <button class="filter-btn skill-filter-btn" data-filter="database"><i class="fa-solid fa-database"></i> Databases</button>
+          <button class="filter-btn skill-filter-btn" data-filter="soft"><i class="fa-solid fa-people-group"></i> Soft Skills</button>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid">
+          
+          <!-- Python -->
+          <div class="glass-card skill-card reveal" data-category="languages ai">
+            <div>
+              <div class="skill-card-top">
+                <div class="skill-icon-wrap"><i class="devicon-python-plain" style="color:#38bdf8;"></i></div>
+                <div>
+                  <h4 class="skill-name">Python</h4>
+                  <div class="skill-category-tag">Programming Language</div>
+                </div>
+              </div>
+              <p class="skill-desc">Core language for algorithmic problem solving, scripting, and deep learning model engineering.</p>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-sub-tag">NPTEL Certified</span>
+              <span class="tech-sub-tag">Deep Learning</span>
+              <span class="tech-sub-tag">Data Preprocessing</span>
+            </div>
+          </div>
+
+          <!-- React.js -->
+          <div class="glass-card skill-card reveal" data-category="frontend backend">
+            <div>
+              <div class="skill-card-top">
+                <div class="skill-icon-wrap"><i class="devicon-react-original" style="color:#61dafb;"></i></div>
+                <div>
+                  <h4 class="skill-name">React.js</h4>
+                  <div class="skill-category-tag">Frontend Library</div>
+                </div>
+              </div>
+              <p class="skill-desc">Building dynamic, responsive user interfaces with reusable component state, hooks, and clean routing.</p>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-sub-tag">Components</span>
+              <span class="tech-sub-tag">Hooks</span>
+              <span class="tech-sub-tag">NoteIt App</span>
+            </div>
+          </div>
+
+          <!-- Angular -->
+          <div class="glass-card skill-card reveal" data-category="frontend">
+            <div>
+              <div class="skill-card-top">
+                <div class="skill-icon-wrap"><i class="devicon-angularjs-plain" style="color:#dd0031;"></i></div>
+                <div>
+                  <h4 class="skill-name">Angular</h4>
+                  <div class="skill-category-tag">Frontend Framework</div>
+                </div>
+              </div>
+              <p class="skill-desc">Engineered component-based modular web portal with routing, state management, and form validation during Infosys internship.</p>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-sub-tag">Infosys Springboard</span>
+              <span class="tech-sub-tag">Routing</span>
+              <span class="tech-sub-tag">Form Validation</span>
+            </div>
+          </div>
+
+          <!-- MERN Stack -->
+          <div class="glass-card skill-card reveal" data-category="backend frontend">
+            <div>
+              <div class="skill-card-top">
+                <div class="skill-icon-wrap"><i class="devicon-nodejs-plain" style="color:#68a063;"></i></div>
+                <div>
+                  <h4 class="skill-name">MERN Stack</h4>
+                  <div class="skill-category-tag">Full-Stack Architecture</div>
+                </div>
+              </div>
+              <p class="skill-desc">Full-stack web applications combining MongoDB, Express.js, React.js, and Node.js with REST API workflows.</p>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-sub-tag">CSC India Certified</span>
+              <span class="tech-sub-tag">Full-Stack</span>
+              <span class="tech-sub-tag">JWT Auth</span>
+            </div>
+          </div>
+
+          <!-- Deep Learning / CNN-RNN -->
+          <div class="glass-card skill-card reveal" data-category="ai">
+            <div>
+              <div class="skill-card-top">
+                <div class="skill-icon-wrap"><i class="fa-solid fa-network-wired" style="color:#a855f7;"></i></div>
+                <div>
+                  <h4 class="skill-name">CNN &amp; RNN Models</h4>
+                  <div class="skill-category-tag">Deep Learning / AI</div>
+                </div>
+              </div>
+              <p class="skill-desc">Designing and training hybrid CNN-LSTM/GRU/BiLSTM architectures for complex image classification problems.</p>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-sub-tag">IEEE ICIH 2025</span>
+              <span class="tech-sub-tag">LSTM / BiLSTM</span>
+              <span class="tech-sub-tag">GRU</span>
+            </div>
+          </div>
+
+          <!-- Image Preprocessing & Tuning -->
+          <div class="glass-card skill-card reveal" data-category="ai">
+            <div>
+              <div class="skill-card-top">
+                <div class="skill-icon-wrap"><i class="fa-solid fa-sliders" style="color:#38bdf8;"></i></div>
+                <div>
+                  <h4 class="skill-name">Image Preprocessing</h4>
+                  <div class="skill-category-tag">Computer Vision &amp; ML</div>
+                </div>
+              </div>
+              <p class="skill-desc">Data augmentation, normalization, dataset preparation, and systematic hyperparameter tuning to optimize model accuracy.</p>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-sub-tag">Augmentation</span>
+              <span class="tech-sub-tag">Optimization</span>
+              <span class="tech-sub-tag">Medical Data</span>
+            </div>
+          </div>
+
+          <!-- SQL & Relational Databases -->
+          <div class="glass-card skill-card reveal" data-category="database languages">
+            <div>
+              <div class="skill-card-top">
+                <div class="skill-icon-wrap"><i class="devicon-mysql-plain" style="color:#00758f;"></i></div>
+                <div>
+                  <h4 class="skill-name">SQL</h4>
+                  <div class="skill-category-tag">Relational Database</div>
+                </div>
+              </div>
+              <p class="skill-desc">Relational database query writing, schema design, table relationships, and structured data handling.</p>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-sub-tag">Queries</span>
+              <span class="tech-sub-tag">CRUD</span>
+              <span class="tech-sub-tag">Data Models</span>
+            </div>
+          </div>
+
+          <!-- HTML5 & CSS3 -->
+          <div class="glass-card skill-card reveal" data-category="frontend">
+            <div>
+              <div class="skill-card-top">
+                <div class="skill-icon-wrap"><i class="devicon-html5-plain" style="color:#e34f26;"></i></div>
+                <div>
+                  <h4 class="skill-name">HTML5 &amp; CSS3</h4>
+                  <div class="skill-category-tag">Web Fundamentals</div>
+                </div>
+              </div>
+              <p class="skill-desc">Semantic markup, responsive layouts, Flexbox/Grid systems, CSS animations, and cross-device design.</p>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-sub-tag">IBM Certified</span>
+              <span class="tech-sub-tag">Responsive UI</span>
+              <span class="tech-sub-tag">Flexbox / Grid</span>
+            </div>
+          </div>
+
+          <!-- Problem Solving -->
+          <div class="glass-card skill-card reveal" data-category="soft">
+            <div>
+              <div class="skill-card-top">
+                <div class="skill-icon-wrap"><i class="fa-solid fa-puzzle-piece" style="color:#f59e0b;"></i></div>
+                <div>
+                  <h4 class="skill-name">Problem Solving</h4>
+                  <div class="skill-category-tag">Core Competency</div>
+                </div>
+              </div>
+              <p class="skill-desc">Strong analytical reasoning, debugging abilities, algorithmic logic, and structural problem breakdown.</p>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-sub-tag">Logical Thinking</span>
+              <span class="tech-sub-tag">Debugging</span>
+            </div>
+          </div>
+
+          <!-- Team Collaboration & Communication -->
+          <div class="glass-card skill-card reveal" data-category="soft">
+            <div>
+              <div class="skill-card-top">
+                <div class="skill-icon-wrap"><i class="fa-solid fa-comments" style="color:#10b981;"></i></div>
+                <div>
+                  <h4 class="skill-name">Communication &amp; Teamwork</h4>
+                  <div class="skill-category-tag">Professional Skills</div>
+                </div>
+              </div>
+              <p class="skill-desc">Articulate communication in technical and collaborative settings, active listening, and strong team spirit.</p>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-sub-tag">Collaboration</span>
+              <span class="tech-sub-tag">Presentation</span>
+            </div>
+          </div>
+
+          <!-- Leadership & Adaptability -->
+          <div class="glass-card skill-card reveal" data-category="soft">
+            <div>
+              <div class="skill-card-top">
+                <div class="skill-icon-wrap"><i class="fa-solid fa-compass" style="color:#ec4899;"></i></div>
+                <div>
+                  <h4 class="skill-name">Leadership &amp; Adaptability</h4>
+                  <div class="skill-category-tag">Core Competency</div>
+                </div>
+              </div>
+              <p class="skill-desc">Fast learner, adaptable to evolving technical frameworks and workflows with high ownership and self-drive.</p>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-sub-tag">Quick Learner</span>
+              <span class="tech-sub-tag">Adaptability</span>
+            </div>
+          </div>
+
+          <!-- Local Storage & Routing -->
+          <div class="glass-card skill-card reveal" data-category="frontend backend">
+            <div>
+              <div class="skill-card-top">
+                <div class="skill-icon-wrap"><i class="fa-solid fa-code-branch" style="color:#38bdf8;"></i></div>
+                <div>
+                  <h4 class="skill-name">SPA Routing &amp; Storage</h4>
+                  <div class="skill-category-tag">Application Architecture</div>
+                </div>
+              </div>
+              <p class="skill-desc">Component-based architecture, client-side routing, local storage persistence, and form validation workflows.</p>
+            </div>
+            <div class="skill-badges">
+              <span class="tech-sub-tag">Local Storage</span>
+              <span class="tech-sub-tag">Client Routing</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PROJECTS SECTION
+         ========================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag"><i class="fa-solid fa-laptop-code"></i> Engineering Showcase</div>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects &amp; Research</span></h2>
+          <p class="section-subtitle">End-to-end software applications and peer-reviewed deep learning research.</p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="projects-filter-bar reveal">
+          <button class="filter-btn project-filter-btn active" data-filter="all">All Projects (3)</button>
+          <button class="filter-btn project-filter-btn" data-filter="ai">AI &amp; Deep Learning</button>
+          <button class="filter-btn project-filter-btn" data-filter="mern">Full Stack (MERN)</button>
+          <button class="filter-btn project-filter-btn" data-filter="angular">Frontend (Angular)</button>
+        </div>
+
+        <div class="projects-container">
+          
+          <!-- FEATURED FLAGSHIP RESEARCH PROJECT -->
+          <div class="featured-project-card project-filter-item reveal" data-category="ai">
+            <div class="featured-project-content">
+              <div class="featured-badge-tag">
+                <i class="fa-solid fa-star"></i> Flagship Research • IEEE ICIH 2025
+              </div>
+              <h3 class="featured-project-title">
+                Automated Malaria Identification Using a Hybrid CNN–RNN Model for Microscopic Blood Smear Classification
+              </h3>
+              <p class="featured-project-desc">
+                An advanced deep learning framework designed to automate the rapid and accurate detection of malaria parasites from microscopic blood smear image samples, reducing diagnostic turnaround time and medical error margins.
+              </p>
+              
+              <ul class="project-highlights-list">
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Designed and implemented a hybrid <strong>CNN–LSTM / GRU / BiLSTM</strong> deep learning model for microscopic blood smear image classification.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Applied comprehensive image preprocessing, normalization, data augmentation, and hyperparameter tuning to optimize classification performance.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Achieved high classification accuracy validated against benchmark clinical datasets.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span><strong>Presented the research work at IEEE ICIH 2025</strong> (International Conference on Intelligent Healthcare).</span>
+                </li>
+              </ul>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill highlight">Python</span>
+                <span class="tech-pill highlight">Deep Learning</span>
+                <span class="tech-pill highlight">CNN</span>
+                <span class="tech-pill highlight">LSTM / GRU / BiLSTM</span>
+                <span class="tech-pill">Image Preprocessing</span>
+                <span class="tech-pill">Benchmark Validation</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-project-modal" data-project="malaria">
+                  <i class="fa-solid fa-circle-info"></i> View Deep-Dive Details
+                </button>
+                <a href="https://github.com/22471A05B6/Malaria" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <i class="fa-brands fa-github"></i> GitHub Profile
+                </a>
+              </div>
+            </div>
+
+            <div class="featured-project-visual">
+              <img src="assets/images/projects/malaria_research.svg" alt="Malaria Deep Learning Architecture" />
+            </div>
+          </div>
+
+          <!-- SECONDARY PROJECTS GRID -->
+          <div class="secondary-projects-grid">
+            
+            <!-- Project 2: NoteIt (MERN Stack) -->
+            <div class="glass-card project-card project-filter-item reveal" data-category="mern">
+              <div class="project-card-image">
+                <img src="assets/images/projects/noteit_mern.svg" alt="NoteIt MERN App" />
+              </div>
+              <div class="project-category-tag">MERN Full Stack Application</div>
+              <h3 class="project-card-title">NoteIt – MERN Stack Application</h3>
+              <p class="project-card-desc">
+                Developed a secure full-stack notes management application using MongoDB, Express.js, React.js, and Node.js. Implemented secure user authentication, complete CRUD operations, and fast keyword search functionality.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-pill">MongoDB</span>
+                <span class="tech-pill">Express.js</span>
+                <span class="tech-pill">React.js</span>
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">JWT Auth</span>
+                <span class="tech-pill">REST API</span>
+              </div>
+              <div class="project-actions" style="margin-top:auto;">
+                <button class="btn btn-secondary btn-sm open-project-modal" data-project="noteit">
+                  <i class="fa-solid fa-circle-info"></i> Project Details
+                </button>
+                <a href="https://github.com/22471A05B6/DigitalNotes" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+
+            <!-- Project 3: GrandEscape (Angular / Infosys Springboard) -->
+            <div class="glass-card project-card project-filter-item reveal" data-category="angular">
+              <div class="project-card-image">
+                <img src="assets/images/projects/grandescape_tourism.svg" alt="GrandEscape Angular Portal" />
+              </div>
+              <div class="project-category-tag">Angular Frontend • Infosys Springboard</div>
+              <h3 class="project-card-title">GrandEscape – Tourism Web Portal</h3>
+              <p class="project-card-desc">
+                Designed and developed a responsive tourism web portal using Angular during the Infosys Springboard Virtual Internship 6.0. Implemented destination browsing, search and filtering, and interactive booking system with strict form validation.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-pill">Angular</span>
+                <span class="tech-pill">TypeScript</span>
+                <span class="tech-pill">HTML5 / CSS3</span>
+                <span class="tech-pill">Component Routing</span>
+                <span class="tech-pill">LocalStorage</span>
+              </div>
+              <div class="project-actions" style="margin-top:auto;">
+                <button class="btn btn-secondary btn-sm open-project-modal" data-project="grandescape">
+                  <i class="fa-solid fa-circle-info"></i> Project Details
+                </button>
+                <a href="https://github.com/22471A05B6" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         EXPERIENCE & INTERNSHIPS TIMELINE
+         ========================================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag"><i class="fa-solid fa-briefcase"></i> Experience</div>
+          <h2 class="section-title">Internships &amp; <span class="gradient-text">Work Experience</span></h2>
+          <p class="section-subtitle">Real-world software engineering practice, project delivery, and frontend architecture.</p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+
+          <!-- Infosys Springboard Item -->
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3 class="timeline-role-title">Virtual Intern – Web Application Development</h3>
+                  <div class="timeline-company">Infosys Springboard Virtual Internship 6.0</div>
+                </div>
+                <div class="timeline-duration-badge">
+                  <i class="fa-regular fa-calendar"></i> Feb 2026 – Mar 2026 (8 Weeks)
+                </div>
+              </div>
+
+              <div class="timeline-project-highlight">
+                <div class="timeline-project-title">
+                  <i class="fa-solid fa-globe" style="color:var(--accent-cyan);"></i> Project: GrandEscape – Web Portal for Tourism Information and Booking
+                </div>
+                <div class="timeline-project-subtitle">
+                  8-Week Intensive Software Internship Program
+                </div>
+              </div>
+
+              <ul class="timeline-bullets">
+                <li>
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Completed an intensive 8-week virtual internship focused on real-world web application development and industry standards.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Designed and developed a responsive, multi-view tourism web portal using <strong>Angular</strong>.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Implemented key user features such as dynamic destination browsing, multi-parameter search and filtering, and a booking system with robust form validation.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Applied modular component-based architecture, client-side routing, and browser local storage for efficient state and data handling.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Gained hands-on experience in modern frontend development, debugging workflows, and mobile-first responsive design.</span>
+                </li>
+              </ul>
+
+              <div class="project-tech-stack" style="margin-bottom:0;">
+                <span class="tech-pill highlight">Angular</span>
+                <span class="tech-pill">TypeScript</span>
+                <span class="tech-pill">Component Architecture</span>
+                <span class="tech-pill">Angular Routing</span>
+                <span class="tech-pill">LocalStorage</span>
+                <span class="tech-pill">Form Validation</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         EDUCATION SECTION
+         ========================================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Education</div>
+          <h2 class="section-title">Academic <span class="gradient-text">Background</span></h2>
+          <p class="section-subtitle">Verified academic qualifications, degrees, and academic performance.</p>
+        </div>
+
+        <div class="education-grid">
+          
+          <!-- M.Tech (Current) -->
+          <div class="glass-card education-card featured-edu reveal">
+            <div class="education-icon" style="background:rgba(6,182,212,0.15); color:var(--accent-cyan);"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3 class="education-degree">M.Tech in Computer Science &amp; Engineering</h3>
+            <div class="education-institution">
+              <i class="fa-solid fa-building-columns" style="color:var(--accent-cyan); margin-right:6px;"></i>
+              Vignan's Foundation for Science, Technology &amp; Research (VFSTR)
+            </div>
+            <p style="font-size:0.88rem; color:var(--text-secondary); margin-bottom:16px;">
+              Postgraduate studies specializing in Advanced Computer Science, Intelligent Systems, Machine Learning, and Scalable Software Architectures.
+            </p>
+            <div class="education-meta">
+              <span class="education-year">2026 – Present</span>
+              <span class="education-score" style="color:#38bdf8; background:rgba(6,182,212,0.15); border-color:rgba(6,182,212,0.3);">Pursuing (1st Year)</span>
+            </div>
+          </div>
+
+          <!-- B.Tech -->
+          <div class="glass-card education-card reveal">
+            <div class="education-icon"><i class="fa-solid fa-user-graduate"></i></div>
+            <h3 class="education-degree">B.Tech in Computer Science Engineering</h3>
+            <div class="education-institution">
+              <i class="fa-solid fa-building-columns" style="color:var(--primary-light); margin-right:6px;"></i>
+              Narasaraopet Engineering College
+            </div>
+            <p style="font-size:0.88rem; color:var(--text-secondary); margin-bottom:16px;">
+              Core coursework in Data Structures, Algorithms, Full Stack Web Development, Database Management, and Deep Learning.
+            </p>
+            <div class="education-meta">
+              <span class="education-year">2022 – 2026</span>
+              <span class="education-score">82.5% Aggregate</span>
+            </div>
+          </div>
+
+          <!-- Intermediate (MPC) -->
+          <div class="glass-card education-card reveal">
+            <div class="education-icon"><i class="fa-solid fa-school"></i></div>
+            <h3 class="education-degree">Intermediate (MPC)</h3>
+            <div class="education-institution">
+              <i class="fa-solid fa-building-columns" style="color:var(--accent-cyan); margin-right:6px;"></i>
+              Narayana Junior College, Guntur
+            </div>
+            <p style="font-size:0.88rem; color:var(--text-secondary); margin-bottom:16px;">
+              Focused curriculum in Mathematics, Physics, and Chemistry, building analytical and mathematical problem-solving skills.
+            </p>
+            <div class="education-meta">
+              <span class="education-year">2020 – 2022</span>
+              <span class="education-score">95.3%</span>
+            </div>
+          </div>
+
+          <!-- SSC -->
+          <div class="glass-card education-card reveal">
+            <div class="education-icon"><i class="fa-solid fa-book-open"></i></div>
+            <h3 class="education-degree">Secondary School Certificate (SSC)</h3>
+            <div class="education-institution">
+              <i class="fa-solid fa-building-columns" style="color:var(--accent-emerald); margin-right:6px;"></i>
+              G.K.R School, Guntur
+            </div>
+            <p style="font-size:0.88rem; color:var(--text-secondary); margin-bottom:16px;">
+              Comprehensive secondary education with distinction across foundational science and mathematics subjects.
+            </p>
+            <div class="education-meta">
+              <span class="education-year">2020</span>
+              <span class="education-score">92.8%</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CERTIFICATIONS SECTION
+         ========================================== -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag"><i class="fa-solid fa-certificate"></i> Certifications</div>
+          <h2 class="section-title">Credentials &amp; <span class="gradient-text">Certificates</span></h2>
+          <p class="section-subtitle">Industry certifications validating full-stack engineering, AI, and computing mastery.</p>
+        </div>
+
+        <div class="certifications-grid">
+          
+          <!-- Cert 1 -->
+          <div class="glass-card cert-card reveal">
+            <div>
+              <div class="cert-top">
+                <div class="cert-icon-box"><i class="fa-solid fa-code"></i></div>
+                <div>
+                  <div class="cert-issuer">CSC India</div>
+                  <h4 class="cert-title">MERN Full Stack with AI</h4>
+                </div>
+              </div>
+              <p style="font-size:0.86rem; color:var(--text-secondary); line-height:1.5;">
+                Comprehensive certification covering MongoDB, Express, React, Node.js, and AI-driven development practices.
+              </p>
+            </div>
+            <div class="cert-footer">
+              <span class="cert-year">2025</span>
+              <span class="cert-verified"><i class="fa-solid fa-circle-check"></i> Certified</span>
+            </div>
+          </div>
+
+          <!-- Cert 2 -->
+          <div class="glass-card cert-card reveal">
+            <div>
+              <div class="cert-top">
+                <div class="cert-icon-box" style="background:rgba(99,102,241,0.15); color:var(--primary-light);"><i class="fa-solid fa-globe"></i></div>
+                <div>
+                  <div class="cert-issuer">IBM</div>
+                  <h4 class="cert-title">Web Development Fundamentals</h4>
+                </div>
+              </div>
+              <p style="font-size:0.86rem; color:var(--text-secondary); line-height:1.5;">
+                Core certification validating foundational web engineering, HTML5, CSS3, JavaScript architecture, and responsive styling.
+              </p>
+            </div>
+            <div class="cert-footer">
+              <span class="cert-year">IBM Credential</span>
+              <span class="cert-verified"><i class="fa-solid fa-circle-check"></i> Certified</span>
+            </div>
+          </div>
+
+          <!-- Cert 3 -->
+          <div class="glass-card cert-card reveal">
+            <div>
+              <div class="cert-top">
+                <div class="cert-icon-box" style="background:rgba(56,189,248,0.15); color:#38bdf8;"><i class="devicon-python-plain"></i></div>
+                <div>
+                  <div class="cert-issuer">NPTEL / IIT</div>
+                  <h4 class="cert-title">The Joy of Computing in Python</h4>
+                </div>
+              </div>
+              <p style="font-size:0.86rem; color:var(--text-secondary); line-height:1.5;">
+                Advanced academic computing coursework in Python programming, algorithmic data structures, and computational thinking.
+              </p>
+            </div>
+            <div class="cert-footer">
+              <span class="cert-year">NPTEL / IIT</span>
+              <span class="cert-verified"><i class="fa-solid fa-circle-check"></i> Certified</span>
+            </div>
+          </div>
+
+          <!-- Cert 4 -->
+          <div class="glass-card cert-card reveal">
+            <div>
+              <div class="cert-top">
+                <div class="cert-icon-box" style="background:rgba(16,185,129,0.15); color:var(--accent-emerald);"><i class="fa-solid fa-file-signature"></i></div>
+                <div>
+                  <div class="cert-issuer">ICAT (2025)</div>
+                  <h4 class="cert-title">Internship Common Aptitude Test</h4>
+                </div>
+              </div>
+              <p style="font-size:0.86rem; color:var(--text-secondary); line-height:1.5;">
+                Certificate of Participation evaluating logical problem-solving, algorithmic aptitude, and technical reasoning.
+              </p>
+            </div>
+            <div class="cert-footer">
+              <span class="cert-year">2025</span>
+              <span class="cert-verified"><i class="fa-solid fa-circle-check"></i> Participation</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         ACHIEVEMENTS SECTION
+         ========================================== -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag"><i class="fa-solid fa-trophy"></i> Key Milestones</div>
+          <h2 class="section-title">Recognitions &amp; <span class="gradient-text">Achievements</span></h2>
+          <p class="section-subtitle">Notable milestones from international conferences and academic honors.</p>
+        </div>
+
+        <div class="achievements-grid">
+          
+          <!-- Achievement 1 -->
+          <div class="glass-card achievement-card highlight reveal">
+            <div class="achievement-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="achievement-tag">⭐ International Conference</div>
+            <h3 class="achievement-title">IEEE ICIH 2025 Paper Presentation</h3>
+            <p class="achievement-desc">
+              Selected for research paper presentation at the prestigious <strong>IEEE ICIH 2025</strong> (International Conference) for original research on <em>"Automated Malaria Identification Using a Hybrid CNN–RNN Model for Microscopic Blood Smear Classification"</em>.
+            </p>
+          </div>
+
+          <!-- Achievement 2 -->
+          <div class="glass-card achievement-card reveal">
+            <div class="achievement-icon" style="background:rgba(99,102,241,0.15); color:var(--primary-light);"><i class="fa-solid fa-star"></i></div>
+            <div class="achievement-tag" style="color:var(--primary-light);">Academic Excellence</div>
+            <h3 class="achievement-title">Top Academic Consistency</h3>
+            <p class="achievement-desc">
+              Maintained top-tier academic scores across all milestones: <strong>95.3%</strong> in Intermediate (MPC), <strong>92.8%</strong> in Secondary School Certificate (SSC), and <strong>82.5%</strong> aggregate in B.Tech Computer Science Engineering.
+            </p>
+          </div>
+
+          <!-- Achievement 3 -->
+          <div class="glass-card achievement-card reveal">
+            <div class="achievement-icon" style="background:rgba(6,182,212,0.15); color:var(--accent-cyan);"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="achievement-tag" style="color:var(--accent-cyan);">Industry Program</div>
+            <h3 class="achievement-title">Infosys Springboard 6.0 Completion</h3>
+            <p class="achievement-desc">
+              Successfully completed the competitive 8-week virtual software internship program with Infosys Springboard, delivering the <em>GrandEscape</em> responsive Angular web portal on schedule with high code quality.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CREATIVE FEATURE: INTERACTIVE TERMINAL
+         ========================================== -->
+    <section class="section" id="terminal">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag"><i class="fa-solid fa-terminal"></i> Interactive CLI</div>
+          <h2 class="section-title">Developer <span class="gradient-text">Terminal</span></h2>
+          <p class="section-subtitle">Type commands or click quick action buttons to explore my resume dynamically.</p>
+        </div>
+
+        <div class="terminal-card reveal">
+          <div class="terminal-header">
+            <div class="window-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="terminal-title-text">
+              <i class="fa-solid fa-terminal"></i> hashmi_cli_v1.0.4 -- bash
+            </div>
+            <div style="font-size:0.75rem; color:var(--text-muted);">UTF-8</div>
+          </div>
+
+          <div class="terminal-body" id="terminal-body">
+            <div class="terminal-welcome">
+              Welcome to Hashmi Patan's interactive portfolio terminal! <br />
+              Type <span style="color:#38bdf8; font-weight:600;">help</span> to see all commands, or click any shortcut below:
+            </div>
+
+            <div class="terminal-shortcuts">
+              <span class="cli-pill" data-cmd="about">about</span>
+              <span class="cli-pill" data-cmd="skills">skills</span>
+              <span class="cli-pill" data-cmd="projects">projects</span>
+              <span class="cli-pill" data-cmd="experience">experience</span>
+              <span class="cli-pill" data-cmd="education">education</span>
+              <span class="cli-pill" data-cmd="certifications">certifications</span>
+              <span class="cli-pill" data-cmd="achievements">achievements</span>
+              <span class="cli-pill" data-cmd="contact">contact</span>
+              <span class="cli-pill" data-cmd="sudo hire" style="background:rgba(16,185,129,0.2); border-color:#10b981; color:#34d399;">sudo hire 🚀</span>
+              <span class="cli-pill" data-cmd="clear">clear</span>
+            </div>
+
+            <div class="terminal-output" id="terminal-output"></div>
+
+            <div class="terminal-input-row">
+              <span class="terminal-prompt">visitor@hashmi-portfolio:~$</span>
+              <input type="text" class="terminal-input" id="terminal-input" placeholder="Type a command (e.g. skills, projects, sudo hire)..." autocomplete="off" spellcheck="false" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         DEDICATED RESUME CTA SECTION
+         ========================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="glass-card resume-cta-card reveal">
+          <h2 class="resume-cta-title">Want to Know More About My Journey?</h2>
+          <p class="resume-cta-desc">
+            Download my official resume or view it directly in your browser. All qualifications, scores, and experiences are verified.
+          </p>
+          <div class="resume-actions-row">
+            <a href="Hashmi_Patan_Resume.pdf" download="Hashmi_Patan_Resume.pdf" class="btn btn-primary">
+              <i class="fa-solid fa-download"></i> Download Resume (PDF)
+            </a>
+            <button class="btn btn-secondary open-resume-modal">
+              <i class="fa-solid fa-file-lines"></i> View Resume Modal
+            </button>
+            <a href="mailto:patanhashmi20@gmail.com" class="btn btn-cyan">
+              <i class="fa-solid fa-envelope"></i> Invite for Interview
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION
+         ========================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag"><i class="fa-solid fa-envelope"></i> Contact</div>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">Reach out for job opportunities, internships, research collaborations, or queries.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info Column -->
+          <div class="contact-info-column reveal">
+            
+            <div class="glass-card contact-card-item">
+              <div class="contact-item-left">
+                <div class="contact-icon-box"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <div class="contact-label">Email Address</div>
+                  <div class="contact-value">patanhashmi20@gmail.com</div>
+                </div>
+              </div>
+              <button class="copy-btn" data-copy="patanhashmi20@gmail.com" title="Copy Email">
+                <i class="fa-regular fa-copy"></i> Copy
+              </button>
+            </div>
+
+            <div class="glass-card contact-card-item">
+              <div class="contact-item-left">
+                <div class="contact-icon-box"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <div class="contact-label">Phone Number</div>
+                  <div class="contact-value">+91-9618093160</div>
+                </div>
+              </div>
+              <button class="copy-btn" data-copy="+919618093160" title="Copy Phone">
+                <i class="fa-regular fa-copy"></i> Copy
+              </button>
+            </div>
+
+            <div class="glass-card contact-card-item">
+              <div class="contact-item-left">
+                <div class="contact-icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <div class="contact-label">Location</div>
+                  <div class="contact-value">Guntur, Andhra Pradesh, India</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card contact-card-item">
+              <div class="contact-item-left">
+                <div class="contact-icon-box"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div>
+                  <div class="contact-label">LinkedIn Profile</div>
+                  <div class="contact-value">linkedin.com/in/hashmi-patan-670865276</div>
+                </div>
+              </div>
+              <a href="https://linkedin.com/in/hashmi-patan-670865276" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Visit
+              </a>
+            </div>
+
+            <div class="glass-card contact-card-item">
+              <div class="contact-item-left">
+                <div class="contact-icon-box"><i class="fa-brands fa-github"></i></div>
+                <div>
+                  <div class="contact-label">GitHub Profile</div>
+                  <div class="contact-value">github.com/22471A05B6</div>
+                </div>
+              </div>
+              <a href="https://github.com/22471A05B6" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Visit
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Contact Form -->
+          <div class="glass-card contact-form-card reveal">
+            <h3 class="contact-form-title">Send a Message</h3>
+            <p class="contact-form-subtitle">Fill out the form below to send an email inquiry directly to my inbox.</p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Your Name</label>
+                <input type="text" id="contact-name" class="form-control" placeholder="e.g. John Doe" required />
+                <span class="form-error-msg">Please enter your name</span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Your Email</label>
+                <input type="email" id="contact-email" class="form-control" placeholder="e.g. john@example.com" required />
+                <span class="form-error-msg">Please enter a valid email address</span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <input type="text" id="contact-subject" class="form-control" placeholder="e.g. Software Engineering Opportunity" required />
+                <span class="form-error-msg">Please enter a subject</span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea id="contact-message" class="form-control" placeholder="Write your message or inquiry here..." required></textarea>
+                <span class="form-error-msg">Message must be at least 10 characters</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">
+                <i class="fa-solid fa-paper-plane"></i> Send Message via Email
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-title">&lt;HP /&gt; Hashmi Patan</div>
+          <div class="footer-tagline">Building ideas into meaningful, reliable digital experiences.</div>
+        </div>
+
+        <nav class="footer-nav">
+          <a href="#home" class="footer-link">Home</a>
+          <a href="#about" class="footer-link">About</a>
+          <a href="#skills" class="footer-link">Skills</a>
+          <a href="#projects" class="footer-link">Projects</a>
+          <a href="#experience" class="footer-link">Experience</a>
+          <a href="#education" class="footer-link">Education</a>
+          <a href="#certifications" class="footer-link">Certifications</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Hashmi Patan. All rights reserved.
+        </div>
+        <div class="footer-declaration">
+          "I hereby declare that the information furnished above is true and correct to the best of my knowledge and belief."
+        </div>
+        <div style="display:flex; gap:12px;">
+          <a href="https://github.com/22471A05B6" target="_blank" rel="noopener noreferrer" style="color:var(--text-secondary);" title="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/in/hashmi-patan-670865276" target="_blank" rel="noopener noreferrer" style="color:var(--text-secondary);" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:patanhashmi20@gmail.com" style="color:var(--text-secondary);" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       MODALS
+       ========================================== -->
+
+  <!-- Project Deep Dive Modal -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-title" id="modal-project-title">Project Overview</div>
+        <button class="modal-close-btn" aria-label="Close Project Modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="project-modal-body">
+        <!-- Dynamically Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Preview Modal -->
+  <div class="modal-overlay" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="modal-resume-title">
+    <div class="modal-window" style="max-width:850px;">
+      <div class="modal-header">
+        <div class="modal-title" id="modal-resume-title">
+          <i class="fa-solid fa-file-pdf" style="color:#ef4444; margin-right:8px;"></i> Hashmi Patan – Resume
+        </div>
+        <button class="modal-close-btn" aria-label="Close Resume Modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div style="background:#070d1d; border-radius:10px; padding:24px; border:1px solid rgba(255,255,255,0.08); margin-bottom:20px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:14px; margin-bottom:16px;">
+            <div>
+              <h2 style="font-size:1.4rem; color:#ffffff;">HASHMI PATAN</h2>
+              <div style="color:var(--text-secondary); font-size:0.88rem;">Guntur, Andhra Pradesh, India • +91-9618093160 • patanhashmi20@gmail.com</div>
+            </div>
+            <a href="Hashmi_Patan_Resume.pdf" download="Hashmi_Patan_Resume.pdf" class="btn btn-primary btn-sm">
+              <i class="fa-solid fa-download"></i> Download PDF
+            </a>
+          </div>
+
+          <div style="font-size:0.9rem; color:#cbd5e1; line-height:1.7;">
+            <div style="margin-bottom:14px;">
+              <strong style="color:#38bdf8;">Objective:</strong><br />
+              An enthusiastic software graduate seeking an entry-level position to apply programming skills, problem-solving abilities, and a strong learning mindset in designing, developing, and maintaining efficient and reliable software solutions.
+            </div>
+
+            <div style="margin-bottom:14px;">
+              <strong style="color:#a78bfa;">Education:</strong><br />
+              • Vignan's Foundation for Science, Tech &amp; Research | M.Tech in CSE (2026–Present) | <strong style="color:#38bdf8;">Pursuing</strong><br />
+              • Narasaraopet Engineering College | B.Tech in CSE (2022–2026) | <strong>82.5%</strong><br />
+              • Narayana Junior College, Guntur | Intermediate (MPC) (2020–2022) | <strong>95.3%</strong><br />
+              • G.K.R School, Guntur | SSC (2020) | <strong>92.8%</strong>
+            </div>
+
+            <div style="margin-bottom:14px;">
+              <strong style="color:#34d399;">Experience:</strong><br />
+              • Infosys Springboard Virtual Internship 6.0 (Feb 2026 – Mar 2026)<br />
+              &nbsp;&nbsp;<em>Project: GrandEscape – Web Portal for Tourism Information and Booking (Angular)</em>
+            </div>
+
+            <div style="margin-bottom:14px;">
+              <strong style="color:#f472b6;">Projects:</strong><br />
+              • <strong>Automated Malaria Identification Using a Hybrid CNN–RNN Model</strong> (Presented at IEEE ICIH 2025)<br />
+              • <strong>NoteIt – MERN Stack Application</strong> (MongoDB, Express, React, Node.js)<br />
+              • <strong>GrandEscape – Tourism Web Portal</strong> (Angular, Routing, LocalStorage)
+            </div>
+
+            <div>
+              <strong style="color:#fbbf24;">Certifications:</strong><br />
+              • MERN Full Stack with AI – CSC India (2025)<br />
+              • IBM Web Development Fundamentals<br />
+              • NPTEL – The Joy of Computing in Python<br />
+              • ICAT 2025 Certificate of Participation
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:flex-end; gap:12px;">
+          <a href="Hashmi_Patan_Resume.pdf" download="Hashmi_Patan_Resume.pdf" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-download"></i> Download Full Resume (PDF)
+          </a>
+          <button class="btn btn-secondary btn-sm close-modal-action">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Back To Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="assets/js/particles.js"></script>
+  <script src="assets/js/terminal.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
